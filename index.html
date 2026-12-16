@@ -78,7 +78,7 @@ iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#111111
   if(/[?&]instalar=1/.test(q)){ document.getElementById("portada").hidden = false; return; } // portada para compartir: se ve el botón y las instrucciones
   var f = document.createElement("iframe");
   f.title = "Panel de gestión";
-  f.allow = "clipboard-write";
+  f.allow = "clipboard-write; fullscreen";
   function abrir(){ f.src = PANEL_URL + (PANEL_URL.indexOf("?") > -1 ? "&" : "?") + "nb=-10&t=" + Date.now(); }
   abrir();
   document.body.appendChild(f);
